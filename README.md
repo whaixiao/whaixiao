@@ -39,10 +39,13 @@ Desarrollador enfocado en construir aplicaciones web y móviles robustas, limpia
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
-| **Link Shortener & Analytics** | Acortador de URLs con panel interactivo de analíticas en tiempo real. | `FastAPI` `React` `MongoDB` `Tailwind` |
-| **Real-Time Collaborative Notes** | Bloc de notas colaborativo concurrente en la nube con sincronización activa. | `React` `TypeScript` `Firebase` |
-| **Password Generator API** | Servicio REST para generación y validación de credenciales con cliente web. | `Java` `Spring Boot` `React` |
-| **TidyUp (Mobile)** | Aplicación móvil para administración compartida de tareas del hogar. | `Android (Java)` `Firebase` |
+| **[Link Shortener & Analytics](https://github.com/whaixiao/link-shortener-analytics)** | Acortador de URLs con alias personalizados y panel de analíticas por día, dispositivo, navegador y origen del tráfico. | `FastAPI` `MongoDB` `React` `TypeScript` `Tailwind` `Docker` |
+| **[Real-Time Collaborative Notes](https://github.com/whaixiao/Real-time-collaborative-notes)** | Notas colaborativas en tiempo real: compartir por enlace, presencia de usuarios y reglas de seguridad probadas. | `React` `TypeScript` `Firebase` `Tailwind` |
+| **[Password Generator API](https://github.com/whaixiao/password-api)** | API REST que genera contraseñas criptográficamente seguras con medidor de entropía, más su cliente web. | `Java` `Spring Boot` `JUnit` `React` `Tailwind` |
+| **[GitHub Visualizer](https://github.com/whaixiao/github-visualizer)** | Explorador de perfiles de GitHub: lenguajes, repositorios destacados y actividad por año. | `React` `TypeScript` `Recharts` `Tailwind` |
+| **[Pomodoro](https://github.com/whaixiao/App-Pomodoro)** | Temporizador Pomodoro con ciclos automáticos, estadísticas diarias y notificaciones, sin dependencias. | `JavaScript` `HTML` `CSS` |
+
+Todos los proyectos incluyen tests y CI con GitHub Actions.
 
 ---
 
@@ -54,20 +57,3 @@ Desarrollador enfocado en construir aplicaciones web y móviles robustas, limpia
 </p>
 
 ---
-
-
-
-<!--
-**whaixiao/whaixiao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
