@@ -5,9 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="TODO_URL_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tu-email@ejemplo.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="TODO_URL_CV"><img src="https://img.shields.io/badge/Descargar_CV-111827?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/haixiao-wang-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:whaixiao30@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -16,13 +15,13 @@
 
 Construyo productos completos, no solo pantallas: modelo los datos, diseño la API, hago la interfaz, la cubro con tests y la dejo desplegada. Me fijo en los detalles que en producción importan: dinero sin errores de redondeo, aislamiento de datos entre usuarios, contraseñas bien guardadas y CI que no deja pasar nada roto.
 
-**Disponible para:** TODO (ej. puestos junior de backend / fullstack · Madrid, híbrido o remoto).
+**Abierto a oportunidades** como desarrollador backend / fullstack · Madrid (híbrido o remoto).
 
 ---
 
 ### Proyectos destacados
 
-#### ✉️ [Sobres](https://github.com/whaixiao/sobres) · [Demo](TODO_URL_DEMO_SOBRES)
+#### ✉️ [Sobres](https://github.com/whaixiao/sobres) · [Demo](https://sobres-04mu.onrender.com)
 **Presupuesto personal por sobres, con web instalable y app Android.**
 `Node.js` `Express` `PostgreSQL` `React` `TypeScript` `Android` `Docker`
 
@@ -30,6 +29,8 @@ Construyo productos completos, no solo pantallas: modelo los datos, diseño la A
 - **Importación de extractos CSV** de banco: detecta formatos, evita duplicados y categoriza automáticamente.
 - **Seguridad:** contraseñas con scrypt, cookies HttpOnly/Secure/SameSite, bloqueo por intentos y aislamiento entre usuarios en la propia base de datos (claves foráneas compuestas).
 - Previsión de gasto, detección de cobros recurrentes, PWA y cliente Android nativo.
+
+<sub>La demo usa el plan gratuito de Render: si lleva un rato sin visitas, la primera carga tarda ~50 s.</sub>
 
 #### 🔗 [Link Shortener & Analytics](https://github.com/whaixiao/link-shortener-analytics) · [Demo](https://whaixiao.github.io/link-shortener-analytics/)
 **Acortador de URLs con panel de analíticas por día, dispositivo, navegador y origen.**
@@ -70,5 +71,5 @@ Construyo productos completos, no solo pantallas: modelo los datos, diseño la A
 ---
 
 <p align="center">
-  <b>¿Buscas a alguien para tu equipo?</b> Escríbeme a <a href="mailto:tu-email@ejemplo.com">tu-email@ejemplo.com</a> o por <a href="TODO_URL_LINKEDIN">LinkedIn</a>.
+  <b>¿Buscas a alguien para tu equipo?</b> Escríbeme a <a href="mailto:whaixiao30@gmail.com">whaixiao30@gmail.com</a> o por <a href="https://www.linkedin.com/in/haixiao-wang-dev/">LinkedIn</a>.
 </p>
